@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Red List data: download it, never commit it (IUCN terms, section 4)
+data/raw/
+data/export/
+
+# dbt build output
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# AI-tool folders and files
+.claude/
+.agents/
+.mcp.json
+skills-lock.json
+.user.yml
+
+# Editors and OS
+.vscode/
+.DS_Store
