@@ -1,0 +1,129 @@
+{
+ "assessment_id": 5002072,
+ "sis_taxon_id": 900296,
+ "assessment_date": "2008-03-15T00:00:00.000+00:00",
+ "year_published": "2015",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900296/5002072",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "2",
+  "description": {
+   "en": "Stable"
+  }
+ },
+ "taxon": {
+  "sis_id": 900296,
+  "scientific_name": "Fictusmag indicus296",
+  "kingdom_name": "PLANTAE",
+  "class_name": "MAGNOLIOPSIDA",
+  "order_name": "FABALES",
+  "family_name": "FABACEAE",
+  "genus_name": "Fictusmag",
+  "species_name": "indicus296",
+  "common_names": [
+   {
+    "name": "Test Magnoliopsida 296",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "9_3_3",
+   "description": {
+    "en": "Agricultural effluents"
+   },
+   "timing": "Future",
+   "scope": "Majority (50-90%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_1_1",
+   "description": {
+    "en": "Intentional use (hunting)"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Rapid Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "7_2_1",
+   "description": {
+    "en": "Dams (abstraction)"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "1_1",
+   "description": {
+    "en": "Housing & urban areas"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Dams and water extraction have dried the lower river. Urban sprawl around the city has removed much of the range. Poaching for skins continues.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

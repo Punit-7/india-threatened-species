@@ -1,0 +1,101 @@
+{
+ "assessment_id": 5000217,
+ "sis_taxon_id": 900031,
+ "assessment_date": "2020-06-15T00:00:00.000+00:00",
+ "year_published": "2009",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900031/5000217",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900031,
+  "scientific_name": "Fictusmam indicus031",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "MAMMALIA",
+  "order_name": "CARNIVORA",
+  "family_name": "FELIDAE",
+  "genus_name": "Fictusmam",
+  "species_name": "indicus031",
+  "common_names": [
+   {
+    "name": "Test Mammalia 31",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "9_1_1",
+   "description": {
+    "en": "Sewage"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "7_1_1",
+   "description": {
+    "en": "Fire frequency increase"
+   },
+   "timing": "Future",
+   "scope": "Unknown",
+   "severity": "Negligible declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Domestic waste water pollutes the wetland. There is no evidence that hunting is a threat to this species. Burning has become more frequent in the dry season.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

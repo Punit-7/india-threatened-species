@@ -1,0 +1,115 @@
+{
+ "assessment_id": 5002184,
+ "sis_taxon_id": 900312,
+ "assessment_date": "2021-09-15T00:00:00.000+00:00",
+ "year_published": "2023",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900312/5002184",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900312,
+  "scientific_name": "Fictusmag indicus312",
+  "kingdom_name": "PLANTAE",
+  "class_name": "MAGNOLIOPSIDA",
+  "order_name": "FABALES",
+  "family_name": "FABACEAE",
+  "genus_name": "Fictusmag",
+  "species_name": "indicus312",
+  "common_names": [
+   {
+    "name": "Test Magnoliopsida 312",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "4_1",
+   "description": {
+    "en": "Roads & railroads"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "6_1",
+   "description": {
+    "en": "Recreational activities"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "1_1",
+   "description": {
+    "en": "Housing & urban areas"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>A new railway line cuts through the forest. Urban sprawl around the city has removed much of the range. Tourists disturb nesting birds on the beaches. There is no evidence that hunting is a threat to this species.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

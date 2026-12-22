@@ -1,0 +1,101 @@
+{
+ "assessment_id": 5000616,
+ "sis_taxon_id": 900088,
+ "assessment_date": "2013-06-15T00:00:00.000+00:00",
+ "year_published": "2025",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900088/5000616",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "EN",
+  "description": {
+   "en": "Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900088,
+  "scientific_name": "Fictusave indicus088",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AVES",
+  "order_name": "PASSERIFORMES",
+  "family_name": "MUSCICAPIDAE",
+  "genus_name": "Fictusave",
+  "species_name": "indicus088",
+  "common_names": [
+   {
+    "name": "Test Aves 88",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "9_3_3",
+   "description": {
+    "en": "Agricultural effluents"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Rapid Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "2_1_3",
+   "description": {
+    "en": "Agro-industry farming"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Fertiliser run-off causes algal blooms.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

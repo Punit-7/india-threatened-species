@@ -1,0 +1,129 @@
+{
+ "assessment_id": 5000308,
+ "sis_taxon_id": 900044,
+ "assessment_date": "2021-01-15T00:00:00.000+00:00",
+ "year_published": "2019",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900044/5000308",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "3",
+  "description": {
+   "en": "Unknown"
+  }
+ },
+ "taxon": {
+  "sis_id": 900044,
+  "scientific_name": "Fictusave indicus044",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AVES",
+  "order_name": "PASSERIFORMES",
+  "family_name": "MUSCICAPIDAE",
+  "genus_name": "Fictusave",
+  "species_name": "indicus044",
+  "common_names": [
+   {
+    "name": "Test Aves 44",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "5_3_5",
+   "description": {
+    "en": "Logging (large scale)"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Negligible declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "4_1",
+   "description": {
+    "en": "Roads & railroads"
+   },
+   "timing": "Future",
+   "scope": "Majority (50-90%)",
+   "severity": "Rapid Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "8_1_2",
+   "description": {
+    "en": "Invasive species"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Rapid Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_1_1",
+   "description": {
+    "en": "Intentional use (hunting)"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Unknown",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Poaching for skins continues. Commercial timber extraction thins the forest. Lantana camara has spread through the understorey. A new railway line cuts through the forest.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "assessment_id": 5001092,
+ "sis_taxon_id": 900156,
+ "assessment_date": "2016-02-15T00:00:00.000+00:00",
+ "year_published": "2024",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900156/5001092",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "CR",
+  "description": {
+   "en": "Critically Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "2",
+  "description": {
+   "en": "Stable"
+  }
+ },
+ "taxon": {
+  "sis_id": 900156,
+  "scientific_name": "Fictusamp indicus156",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AMPHIBIA",
+  "order_name": "ANURA",
+  "family_name": "RANIDAE",
+  "genus_name": "Fictusamp",
+  "species_name": "indicus156",
+  "common_names": [
+   {
+    "name": "Test Amphibia 156",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "11_1",
+   "description": {
+    "en": "Habitat shifting & alteration"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Unknown",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "1_1",
+   "description": {
+    "en": "Housing & urban areas"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Rising temperatures shrink the cloud forest. There is no evidence that hunting is a threat to this species. Urban sprawl around the city has removed much of the range.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

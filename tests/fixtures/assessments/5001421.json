@@ -1,0 +1,115 @@
+{
+ "assessment_id": 5001421,
+ "sis_taxon_id": 900203,
+ "assessment_date": "2011-07-15T00:00:00.000+00:00",
+ "year_published": "2023",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900203/5001421",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "3",
+  "description": {
+   "en": "Unknown"
+  }
+ },
+ "taxon": {
+  "sis_id": 900203,
+  "scientific_name": "Fictusamp indicus203",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AMPHIBIA",
+  "order_name": "ANURA",
+  "family_name": "RANIDAE",
+  "genus_name": "Fictusamp",
+  "species_name": "indicus203",
+  "common_names": [
+   {
+    "name": "Test Amphibia 203",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "9_1_1",
+   "description": {
+    "en": "Sewage"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Negligible declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "2_3_2",
+   "description": {
+    "en": "Small-holder grazing"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Rapid Declines",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "8_1_2",
+   "description": {
+    "en": "Invasive species"
+   },
+   "timing": "Future",
+   "scope": "Unknown",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Cattle and goats trample the breeding sites. Untreated sewage from towns enters the river. Lantana camara has spread through the understorey.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

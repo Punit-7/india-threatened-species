@@ -1,0 +1,87 @@
+{
+ "assessment_id": 5000042,
+ "sis_taxon_id": 900006,
+ "assessment_date": "2013-09-15T00:00:00.000+00:00",
+ "year_published": "2012",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900006/5000042",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "2",
+  "description": {
+   "en": "Stable"
+  }
+ },
+ "taxon": {
+  "sis_id": 900006,
+  "scientific_name": "Fictusmam indicus006",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "MAMMALIA",
+  "order_name": "CARNIVORA",
+  "family_name": "FELIDAE",
+  "genus_name": "Fictusmam",
+  "species_name": "indicus006",
+  "common_names": [
+   {
+    "name": "Test Mammalia 6",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "2_1_3",
+   "description": {
+    "en": "Agro-industry farming"
+   },
+   "timing": "Past, Unlikely to Return",
+   "scope": "Minority (<50%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Forest is being cleared for tea and coffee plantations.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

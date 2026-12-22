@@ -1,0 +1,115 @@
+{
+ "assessment_id": 5002429,
+ "sis_taxon_id": 900347,
+ "assessment_date": "2009-06-15T00:00:00.000+00:00",
+ "year_published": "2013",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900347/5002429",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900347,
+  "scientific_name": "Fictusins indicus347",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "INSECTA",
+  "order_name": "ODONATA",
+  "family_name": "LIBELLULIDAE",
+  "genus_name": "Fictusins",
+  "species_name": "indicus347",
+  "common_names": [
+   {
+    "name": "Test Insecta 347",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "9_1_1",
+   "description": {
+    "en": "Sewage"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Slow, Significant Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "2_3_2",
+   "description": {
+    "en": "Small-holder grazing"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Slow, Significant Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_4_1",
+   "description": {
+    "en": "Fishing (intentional)"
+   },
+   "timing": "Future",
+   "scope": "Majority (50-90%)",
+   "severity": "Unknown",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Livestock grazing degrades the grassland it needs. Domestic waste water pollutes the wetland. It is caught in large numbers by local fisheries.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

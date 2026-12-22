@@ -1,0 +1,115 @@
+{
+ "assessment_id": 5000147,
+ "sis_taxon_id": 900021,
+ "assessment_date": "2012-01-15T00:00:00.000+00:00",
+ "year_published": "2010",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900021/5000147",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900021,
+  "scientific_name": "Fictusmam indicus021",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "MAMMALIA",
+  "order_name": "CARNIVORA",
+  "family_name": "FELIDAE",
+  "genus_name": "Fictusmam",
+  "species_name": "indicus021",
+  "common_names": [
+   {
+    "name": "Test Mammalia 21",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "11_1",
+   "description": {
+    "en": "Habitat shifting & alteration"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Unknown",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "2_3_2",
+   "description": {
+    "en": "Small-holder grazing"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "9_1_1",
+   "description": {
+    "en": "Sewage"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Unknown",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Domestic waste water pollutes the wetland. Livestock grazing degrades the grassland it needs. Rising temperatures shrink the cloud forest.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

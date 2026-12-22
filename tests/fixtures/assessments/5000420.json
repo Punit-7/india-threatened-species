@@ -1,0 +1,115 @@
+{
+ "assessment_id": 5000420,
+ "sis_taxon_id": 900060,
+ "assessment_date": "2021-01-15T00:00:00.000+00:00",
+ "year_published": "2018",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900060/5000420",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "0",
+  "description": {
+   "en": "Increasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900060,
+  "scientific_name": "Fictusave indicus060",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AVES",
+  "order_name": "PASSERIFORMES",
+  "family_name": "MUSCICAPIDAE",
+  "genus_name": "Fictusave",
+  "species_name": "indicus060",
+  "common_names": [
+   {
+    "name": "Test Aves 60",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "8_1_2",
+   "description": {
+    "en": "Invasive species"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "7_1_1",
+   "description": {
+    "en": "Fire frequency increase"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Rapid Declines",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "11_4",
+   "description": {
+    "en": "Storms & flooding"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>The introduced tilapia competes for food.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

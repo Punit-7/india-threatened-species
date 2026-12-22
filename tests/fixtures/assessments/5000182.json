@@ -1,0 +1,87 @@
+{
+ "assessment_id": 5000182,
+ "sis_taxon_id": 900026,
+ "assessment_date": "2019-05-15T00:00:00.000+00:00",
+ "year_published": "2021",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900026/5000182",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "3",
+  "description": {
+   "en": "Unknown"
+  }
+ },
+ "taxon": {
+  "sis_id": 900026,
+  "scientific_name": "Fictusmam indicus026",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "MAMMALIA",
+  "order_name": "CARNIVORA",
+  "family_name": "FELIDAE",
+  "genus_name": "Fictusmam",
+  "species_name": "indicus026",
+  "common_names": [
+   {
+    "name": "Test Mammalia 26",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "4_1",
+   "description": {
+    "en": "Roads & railroads"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Unknown",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": null,
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

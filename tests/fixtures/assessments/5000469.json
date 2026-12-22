@@ -1,0 +1,87 @@
+{
+ "assessment_id": 5000469,
+ "sis_taxon_id": 900067,
+ "assessment_date": "2022-06-15T00:00:00.000+00:00",
+ "year_published": "2011",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900067/5000469",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "2",
+  "description": {
+   "en": "Stable"
+  }
+ },
+ "taxon": {
+  "sis_id": 900067,
+  "scientific_name": "Fictusave indicus067",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AVES",
+  "order_name": "PASSERIFORMES",
+  "family_name": "MUSCICAPIDAE",
+  "genus_name": "Fictusave",
+  "species_name": "indicus067",
+  "common_names": [
+   {
+    "name": "Test Aves 67",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "6_1",
+   "description": {
+    "en": "Recreational activities"
+   },
+   "timing": "Future",
+   "scope": "Unknown",
+   "severity": "Unknown",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Trekking groups trample the alpine meadows.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "assessment_id": 5000945,
+ "sis_taxon_id": 900135,
+ "assessment_date": "2023-07-15T00:00:00.000+00:00",
+ "year_published": "2026",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900135/5000945",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "CR",
+  "description": {
+   "en": "Critically Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "0",
+  "description": {
+   "en": "Increasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900135,
+  "scientific_name": "Fictusrep indicus135",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "REPTILIA",
+  "order_name": "SQUAMATA",
+  "family_name": "AGAMIDAE",
+  "genus_name": "Fictusrep",
+  "species_name": "indicus135",
+  "common_names": [
+   {
+    "name": "Test Reptilia 135",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "8_1_2",
+   "description": {
+    "en": "Invasive species"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>The introduced tilapia competes for food.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

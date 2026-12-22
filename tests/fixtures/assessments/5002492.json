@@ -1,0 +1,129 @@
+{
+ "assessment_id": 5002492,
+ "sis_taxon_id": 900356,
+ "assessment_date": "2017-01-15T00:00:00.000+00:00",
+ "year_published": "2012",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900356/5002492",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "CR",
+  "description": {
+   "en": "Critically Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "2",
+  "description": {
+   "en": "Stable"
+  }
+ },
+ "taxon": {
+  "sis_id": 900356,
+  "scientific_name": "Fictusins indicus356",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "INSECTA",
+  "order_name": "ODONATA",
+  "family_name": "LIBELLULIDAE",
+  "genus_name": "Fictusins",
+  "species_name": "indicus356",
+  "common_names": [
+   {
+    "name": "Test Insecta 356",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "7_1_1",
+   "description": {
+    "en": "Fire frequency increase"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Rapid Declines",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "11_4",
+   "description": {
+    "en": "Storms & flooding"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_3_5",
+   "description": {
+    "en": "Logging (large scale)"
+   },
+   "timing": "Past, Unlikely to Return",
+   "scope": "Majority (50-90%)",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_4_1",
+   "description": {
+    "en": "Fishing (intentional)"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Rapid Declines",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>It is caught in large numbers by local fisheries. Cyclones and storm surges destroy the coastal nests. Burning has become more frequent in the dry season. Commercial timber extraction thins the forest.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "assessment_id": 5001064,
+ "sis_taxon_id": 900152,
+ "assessment_date": "2011-03-15T00:00:00.000+00:00",
+ "year_published": "2012",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900152/5001064",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900152,
+  "scientific_name": "Fictusrep indicus152",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "REPTILIA",
+  "order_name": "SQUAMATA",
+  "family_name": "AGAMIDAE",
+  "genus_name": "Fictusrep",
+  "species_name": "indicus152",
+  "common_names": [
+   {
+    "name": "Test Reptilia 152",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "3_2",
+   "description": {
+    "en": "Mining & quarrying"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Open-cast coal extraction has removed several sites.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

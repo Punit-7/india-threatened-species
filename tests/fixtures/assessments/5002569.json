@@ -1,0 +1,115 @@
+{
+ "assessment_id": 5002569,
+ "sis_taxon_id": 900367,
+ "assessment_date": "2019-07-15T00:00:00.000+00:00",
+ "year_published": "2020",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900367/5002569",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "0",
+  "description": {
+   "en": "Increasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900367,
+  "scientific_name": "Fictusins indicus367",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "INSECTA",
+  "order_name": "ODONATA",
+  "family_name": "LIBELLULIDAE",
+  "genus_name": "Fictusins",
+  "species_name": "indicus367",
+  "common_names": [
+   {
+    "name": "Test Insecta 367",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "9_3_3",
+   "description": {
+    "en": "Agricultural effluents"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Negligible declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_3_5",
+   "description": {
+    "en": "Logging (large scale)"
+   },
+   "timing": "Future",
+   "scope": "Minority (<50%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "8_1_2",
+   "description": {
+    "en": "Invasive species"
+   },
+   "timing": "Future",
+   "scope": "Whole (>90%)",
+   "severity": "Slow, Significant Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Fertiliser run-off causes algal blooms. The introduced tilapia competes for food.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

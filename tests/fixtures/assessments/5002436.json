@@ -1,0 +1,101 @@
+{
+ "assessment_id": 5002436,
+ "sis_taxon_id": 900348,
+ "assessment_date": "2012-01-15T00:00:00.000+00:00",
+ "year_published": "2026",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900348/5002436",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "3",
+  "description": {
+   "en": "Unknown"
+  }
+ },
+ "taxon": {
+  "sis_id": 900348,
+  "scientific_name": "Fictusins indicus348",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "INSECTA",
+  "order_name": "ODONATA",
+  "family_name": "LIBELLULIDAE",
+  "genus_name": "Fictusins",
+  "species_name": "indicus348",
+  "common_names": [
+   {
+    "name": "Test Insecta 348",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "7_1_1",
+   "description": {
+    "en": "Fire frequency increase"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "1_1",
+   "description": {
+    "en": "Housing & urban areas"
+   },
+   "timing": "Past, Unlikely to Return",
+   "scope": "Majority (50-90%)",
+   "severity": "Unknown",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Expanding towns and cities are replacing its habitat. Burning has become more frequent in the dry season.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

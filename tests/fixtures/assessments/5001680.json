@@ -1,0 +1,115 @@
+{
+ "assessment_id": 5001680,
+ "sis_taxon_id": 900240,
+ "assessment_date": "2020-04-15T00:00:00.000+00:00",
+ "year_published": "2016",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": null,
+ "url": "https://www.iucnredlist.org/species/900240/5001680",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "NT",
+  "description": {
+   "en": "Near Threatened"
+  }
+ },
+ "population_trend": {
+  "code": "0",
+  "description": {
+   "en": "Increasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900240,
+  "scientific_name": "Fictusact indicus240",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "ACTINOPTERYGII",
+  "order_name": "CYPRINIFORMES",
+  "family_name": "CYPRINIDAE",
+  "genus_name": "Fictusact",
+  "species_name": "indicus240",
+  "common_names": [
+   {
+    "name": "Test Actinopterygii 240",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "11_1",
+   "description": {
+    "en": "Habitat shifting & alteration"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Unknown",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "2_3_2",
+   "description": {
+    "en": "Small-holder grazing"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Unknown",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "1_1",
+   "description": {
+    "en": "Housing & urban areas"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Slow, Significant Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Urban sprawl around the city has removed much of the range. Cattle and goats trample the breeding sites. Rising temperatures shrink the cloud forest.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

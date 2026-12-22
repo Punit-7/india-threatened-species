@@ -1,0 +1,101 @@
+{
+ "assessment_id": 5000658,
+ "sis_taxon_id": 900094,
+ "assessment_date": "2020-05-15T00:00:00.000+00:00",
+ "year_published": "2023",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900094/5000658",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "EN",
+  "description": {
+   "en": "Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "2",
+  "description": {
+   "en": "Stable"
+  }
+ },
+ "taxon": {
+  "sis_id": 900094,
+  "scientific_name": "Fictusave indicus094",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AVES",
+  "order_name": "PASSERIFORMES",
+  "family_name": "MUSCICAPIDAE",
+  "genus_name": "Fictusave",
+  "species_name": "indicus094",
+  "common_names": [
+   {
+    "name": "Test Aves 94",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "2_3_2",
+   "description": {
+    "en": "Small-holder grazing"
+   },
+   "timing": "Future",
+   "scope": "Minority (<50%)",
+   "severity": "Unknown",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "1_1",
+   "description": {
+    "en": "Housing & urban areas"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Unknown",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Livestock grazing degrades the grassland it needs. Urban sprawl around the city has removed much of the range. The species tolerates some grazing.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

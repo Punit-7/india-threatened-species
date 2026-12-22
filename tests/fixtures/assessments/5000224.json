@@ -1,0 +1,101 @@
+{
+ "assessment_id": 5000224,
+ "sis_taxon_id": 900032,
+ "assessment_date": "2023-08-15T00:00:00.000+00:00",
+ "year_published": "2009",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900032/5000224",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900032,
+  "scientific_name": "Fictusmam indicus032",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "MAMMALIA",
+  "order_name": "CARNIVORA",
+  "family_name": "FELIDAE",
+  "genus_name": "Fictusmam",
+  "species_name": "indicus032",
+  "common_names": [
+   {
+    "name": "Test Mammalia 32",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "3_2",
+   "description": {
+    "en": "Mining & quarrying"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_1_1",
+   "description": {
+    "en": "Intentional use (hunting)"
+   },
+   "timing": "Past, Unlikely to Return",
+   "scope": "Whole (>90%)",
+   "severity": "Unknown",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Open-cast coal extraction has removed several sites.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "assessment_id": 5001596,
+ "sis_taxon_id": 900228,
+ "assessment_date": "2020-06-15T00:00:00.000+00:00",
+ "year_published": "2011",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900228/5001596",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "EN",
+  "description": {
+   "en": "Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900228,
+  "scientific_name": "Fictusact indicus228",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "ACTINOPTERYGII",
+  "order_name": "CYPRINIFORMES",
+  "family_name": "CYPRINIDAE",
+  "genus_name": "Fictusact",
+  "species_name": "indicus228",
+  "common_names": [
+   {
+    "name": "Test Actinopterygii 228",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "3_2",
+   "description": {
+    "en": "Mining & quarrying"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Slow, Significant Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "7_2_1",
+   "description": {
+    "en": "Dams (abstraction)"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Rapid Declines",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_3_5",
+   "description": {
+    "en": "Logging (large scale)"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "1_1",
+   "description": {
+    "en": "Housing & urban areas"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Negligible declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Sand mining and stone quarries destroy the river banks. Dams and water extraction have dried the lower river. Tourists disturb nesting birds on the beaches. Expanding towns and cities are replacing its habitat.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

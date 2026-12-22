@@ -1,0 +1,129 @@
+{
+ "assessment_id": 5000497,
+ "sis_taxon_id": 900071,
+ "assessment_date": "2017-07-15T00:00:00.000+00:00",
+ "year_published": "2013",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900071/5000497",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900071,
+  "scientific_name": "Fictusave indicus071",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AVES",
+  "order_name": "PASSERIFORMES",
+  "family_name": "MUSCICAPIDAE",
+  "genus_name": "Fictusave",
+  "species_name": "indicus071",
+  "common_names": [
+   {
+    "name": "Test Aves 71",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "4_1",
+   "description": {
+    "en": "Roads & railroads"
+   },
+   "timing": "Past, Unlikely to Return",
+   "scope": "Majority (50-90%)",
+   "severity": "Rapid Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "3_2",
+   "description": {
+    "en": "Mining & quarrying"
+   },
+   "timing": "Ongoing",
+   "scope": "Majority (50-90%)",
+   "severity": "Rapid Declines",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_4_1",
+   "description": {
+    "en": "Fishing (intentional)"
+   },
+   "timing": "Past, Unlikely to Return",
+   "scope": "Majority (50-90%)",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "5_1_1",
+   "description": {
+    "en": "Intentional use (hunting)"
+   },
+   "timing": "Ongoing",
+   "scope": "Minority (<50%)",
+   "severity": "Unknown",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Dynamite fishing is reported from the lower reaches. A new railway line cuts through the forest. Poaching for skins continues. Open-cast coal extraction has removed several sites. Large areas were converted to rubber estates.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

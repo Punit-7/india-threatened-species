@@ -1,0 +1,101 @@
+{
+ "assessment_id": 5001078,
+ "sis_taxon_id": 900154,
+ "assessment_date": "2017-02-15T00:00:00.000+00:00",
+ "year_published": "2025",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900154/5001078",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "CR",
+  "description": {
+   "en": "Critically Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "1",
+  "description": {
+   "en": "Decreasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900154,
+  "scientific_name": "Fictusrep indicus154",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "REPTILIA",
+  "order_name": "SQUAMATA",
+  "family_name": "AGAMIDAE",
+  "genus_name": "Fictusrep",
+  "species_name": "indicus154",
+  "common_names": [
+   {
+    "name": "Test Reptilia 154",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "9_3_3",
+   "description": {
+    "en": "Agricultural effluents"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Unknown",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "7_2_1",
+   "description": {
+    "en": "Dams (abstraction)"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Rapid Declines",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>A hydroelectric project changed the flow downstream.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

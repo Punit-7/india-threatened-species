@@ -1,0 +1,87 @@
+{
+ "assessment_id": 5002408,
+ "sis_taxon_id": 900344,
+ "assessment_date": "2013-05-15T00:00:00.000+00:00",
+ "year_published": "2011",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900344/5002408",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "0",
+  "description": {
+   "en": "Increasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900344,
+  "scientific_name": "Fictusins indicus344",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "INSECTA",
+  "order_name": "ODONATA",
+  "family_name": "LIBELLULIDAE",
+  "genus_name": "Fictusins",
+  "species_name": "indicus344",
+  "common_names": [
+   {
+    "name": "Test Insecta 344",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "9_3_3",
+   "description": {
+    "en": "Agricultural effluents"
+   },
+   "timing": "Past, Unlikely to Return",
+   "scope": "Minority (<50%)",
+   "severity": "Negligible declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Pesticide run-off from farms poisons the streams.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

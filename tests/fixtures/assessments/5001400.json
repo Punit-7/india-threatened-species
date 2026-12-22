@@ -1,0 +1,87 @@
+{
+ "assessment_id": 5001400,
+ "sis_taxon_id": 900200,
+ "assessment_date": "2014-01-15T00:00:00.000+00:00",
+ "year_published": "2018",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900200/5001400",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "EN",
+  "description": {
+   "en": "Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "3",
+  "description": {
+   "en": "Unknown"
+  }
+ },
+ "taxon": {
+  "sis_id": 900200,
+  "scientific_name": "Fictusamp indicus200",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AMPHIBIA",
+  "order_name": "ANURA",
+  "family_name": "RANIDAE",
+  "genus_name": "Fictusamp",
+  "species_name": "indicus200",
+  "common_names": [
+   {
+    "name": "Test Amphibia 200",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "11_4",
+   "description": {
+    "en": "Storms & flooding"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Rapid Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Severe floods wash away eggs.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

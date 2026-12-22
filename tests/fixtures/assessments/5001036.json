@@ -1,0 +1,115 @@
+{
+ "assessment_id": 5001036,
+ "sis_taxon_id": 900148,
+ "assessment_date": "2016-02-15T00:00:00.000+00:00",
+ "year_published": "2020",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900148/5001036",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "VU",
+  "description": {
+   "en": "Vulnerable"
+  }
+ },
+ "population_trend": {
+  "code": "2",
+  "description": {
+   "en": "Stable"
+  }
+ },
+ "taxon": {
+  "sis_id": 900148,
+  "scientific_name": "Fictusrep indicus148",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "REPTILIA",
+  "order_name": "SQUAMATA",
+  "family_name": "AGAMIDAE",
+  "genus_name": "Fictusrep",
+  "species_name": "indicus148",
+  "common_names": [
+   {
+    "name": "Test Reptilia 148",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "4_1",
+   "description": {
+    "en": "Roads & railroads"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Causing/Could cause fluctuations",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "9_3_3",
+   "description": {
+    "en": "Agricultural effluents"
+   },
+   "timing": "Past, Unlikely to Return",
+   "scope": "Majority (50-90%)",
+   "severity": "Unknown",
+   "score": "Medium Impact: 6",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "8_1_2",
+   "description": {
+    "en": "Invasive species"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Negligible declines",
+   "score": "Low Impact: 4",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Pollution is not thought to affect it. A new railway line cuts through the forest. The introduced tilapia competes for food. Pesticide run-off from farms poisons the streams.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": true,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}

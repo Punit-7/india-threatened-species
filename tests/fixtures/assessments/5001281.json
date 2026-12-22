@@ -1,0 +1,101 @@
+{
+ "assessment_id": 5001281,
+ "sis_taxon_id": 900183,
+ "assessment_date": "2011-05-15T00:00:00.000+00:00",
+ "year_published": "2026",
+ "latest": true,
+ "possibly_extinct": false,
+ "possibly_extinct_in_the_wild": false,
+ "criteria": "B1ab(iii)",
+ "url": "https://www.iucnredlist.org/species/900183/5001281",
+ "citation": "MADE-UP TEST DATA, not an IUCN assessment.",
+ "red_list_category": {
+  "code": "EN",
+  "description": {
+   "en": "Endangered"
+  }
+ },
+ "population_trend": {
+  "code": "0",
+  "description": {
+   "en": "Increasing"
+  }
+ },
+ "taxon": {
+  "sis_id": 900183,
+  "scientific_name": "Fictusamp indicus183",
+  "kingdom_name": "ANIMALIA",
+  "class_name": "AMPHIBIA",
+  "order_name": "ANURA",
+  "family_name": "RANIDAE",
+  "genus_name": "Fictusamp",
+  "species_name": "indicus183",
+  "common_names": [
+   {
+    "name": "Test Amphibia 183",
+    "main": true,
+    "language": {
+     "code": "eng",
+     "description": {
+      "en": "English"
+     }
+    }
+   }
+  ]
+ },
+ "threats": [
+  {
+   "code": "6_1",
+   "description": {
+    "en": "Recreational activities"
+   },
+   "timing": "Ongoing",
+   "scope": "Whole (>90%)",
+   "severity": "Negligible declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  },
+  {
+   "code": "9_1_1",
+   "description": {
+    "en": "Sewage"
+   },
+   "timing": "Ongoing",
+   "scope": "Unknown",
+   "severity": "Rapid Declines",
+   "score": "High Impact: 8",
+   "text": null,
+   "ias": null,
+   "virus": null,
+   "internationalTrade": null
+  }
+ ],
+ "documentation": {
+  "rationale": "<p>Made-up rationale.</p>",
+  "threats": "<p>Domestic waste water pollutes the wetland. Trekking groups trample the alpine meadows. The species tolerates some grazing.</p>",
+  "habitats": "<p>Made-up habitat text.</p>",
+  "measures": null
+ },
+ "locations": [
+  {
+   "code": "IN",
+   "description": {
+    "en": "India"
+   },
+   "is_endemic": false,
+   "origin": "Native",
+   "presence": "Extant"
+  }
+ ],
+ "systems": [
+  {
+   "code": "0",
+   "description": {
+    "en": "Terrestrial"
+   }
+  }
+ ]
+}
