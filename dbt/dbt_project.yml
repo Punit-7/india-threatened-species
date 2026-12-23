@@ -1,0 +1,26 @@
+name: species
+version: "1.0.0"
+profile: species
+
+models:
+  species:
+    staging:
+      +materialized: view
+      +schema: staging
+    marts:
+      +materialized: table
+      +schema: marts
+      +grants:
+        select: ["app_reader"]
+    ai:
+      +materialized: table
+      +schema: marts
+      +grants:
+        select: ["app_reader"]
+
+seeds:
+  species:
+    +schema: staging
+
+flags:
+  send_anonymous_usage_stats: false

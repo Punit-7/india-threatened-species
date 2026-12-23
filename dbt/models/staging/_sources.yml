@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: india_list
+      - name: assessments
+      - name: load_log
+      - name: rejects
+  - name: ai
+    schema: ai
+    tables:
+      - name: llm_outputs

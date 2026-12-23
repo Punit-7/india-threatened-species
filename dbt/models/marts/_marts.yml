@@ -1,0 +1,30 @@
+version: 2
+models:
+  - name: dim_species
+    description: One row per at-risk species in India (CR, EN, VU, NT), from full assessments.
+    columns:
+      - name: species_key
+        data_tests: [unique, not_null]
+      - name: category_name
+        description: Empty means a category missing from seeds/red_list_categories.csv.
+        data_tests: [not_null]
+  - name: fct_species_threat
+    description: One row per species per top-level IUCN threat.
+    columns:
+      - name: species_threat_key
+        data_tests: [unique, not_null]
+      - name: species_key
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_species')
+                field: species_key
+  - name: fct_threat_summary
+    description: Ongoing threats to threatened species (CR, EN, VU), by group.
+    columns:
+      - name: summary_key
+        data_tests: [unique, not_null]
+  - name: fct_category_counts
+    columns:
+      - name: category
+        data_tests: [unique, not_null]

@@ -1,0 +1,13 @@
+threat_code,threat_name,plain_name
+1,Residential & commercial development,Towns and cities
+2,Agriculture & aquaculture,Farming and fish farms
+3,Energy production & mining,Energy and mining
+4,Transportation & service corridors,Roads and railways
+5,Biological resource use,"Hunting, fishing and logging"
+6,Human intrusions & disturbance,People disturbing wildlife
+7,Natural system modifications,"Dams, fire and water changes"
+8,"Invasive and other problematic species, genes & diseases",Invasive species and disease
+9,Pollution,Pollution
+10,Geological events,"Earthquakes, landslides, volcanoes"
+11,Climate change & severe weather,Climate change and storms
+12,Other options,Other

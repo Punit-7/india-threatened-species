@@ -1,0 +1,17 @@
+class_name,group_name
+MAMMALIA,Mammals
+AVES,Birds
+REPTILIA,Reptiles
+AMPHIBIA,Amphibians
+ACTINOPTERYGII,Bony fishes
+CHONDRICHTHYES,Sharks and rays
+INSECTA,Insects
+ARACHNIDA,Spiders and scorpions
+MALACOSTRACA,Crabs and shrimps
+GASTROPODA,Snails and slugs
+BIVALVIA,Clams and mussels
+ANTHOZOA,Corals
+MAGNOLIOPSIDA,Flowering plants
+LILIOPSIDA,Flowering plants
+PINOPSIDA,Conifers
+POLYPODIOPSIDA,Ferns

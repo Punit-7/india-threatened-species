@@ -1,0 +1,30 @@
+version: 2
+models:
+  - name: stg_india_list
+    columns:
+      - name: assessment_id
+        data_tests: [unique, not_null]
+  - name: stg_assessments
+    columns:
+      - name: assessment_id
+        data_tests: [unique, not_null]
+      - name: category
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ["CR", "EN", "VU", "NT"]
+  - name: stg_threats
+    columns:
+      - name: assessment_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_assessments')
+                field: assessment_id
+      - name: top_code
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('threat_categories')
+                field: threat_code

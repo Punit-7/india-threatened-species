@@ -1,0 +1,9 @@
+category,category_name,risk_rank,is_threatened
+DD,Data Deficient,0,false
+LC,Least Concern,1,false
+NT,Near Threatened,2,false
+VU,Vulnerable,3,true
+EN,Endangered,4,true
+CR,Critically Endangered,5,true
+EW,Extinct in the Wild,6,false
+EX,Extinct,7,false
