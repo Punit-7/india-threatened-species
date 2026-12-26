@@ -1,0 +1,40 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "0 3 1 * *"   # 03:00 UTC on the 1st of every month (08:30 in India)
+  workflow_dispatch:      # adds a "Run workflow" button
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      PGHOST: ${{ secrets.PGHOST }}
+      PGUSER: ${{ secrets.PGUSER }}
+      PGPASSWORD: ${{ secrets.PGPASSWORD }}
+      PGDATABASE: ${{ secrets.PGDATABASE }}
+      PGPORT: "5432"
+      PGSSLMODE: require
+      IUCN_API_TOKEN: ${{ secrets.IUCN_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Is there a new Red List version?
+        id: version
+        run: python ingest/check_version.py
+      - name: Fetch (only if the version changed)
+        if: steps.version.outputs.changed == 'true'
+        run: |
+          python ingest/fetch_list.py
+          python ingest/fetch_details.py
+      - name: Check and load
+        if: steps.version.outputs.changed == 'true'
+        run: python ingest/load.py
+      - name: Build models
+        if: steps.version.outputs.changed == 'true'
+        run: dbt build --project-dir dbt --profiles-dir dbt
