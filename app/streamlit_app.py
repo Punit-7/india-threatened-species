@@ -69,15 +69,15 @@ if len(overall):
 
 # ==== Part 4 · Chart 1 (one bar split by Red List category) ====
 st.subheader("How the assessed species are rated")
-shown = counts[counts["n_species"] > 0].copy()
+shown = counts[(counts["n_species"] > 0) & counts["category_name"].isin(CATEGORY_COLOURS)].copy()
 shown["category_name"] = pd.Categorical(shown["category_name"], categories=list(CATEGORY_COLOURS))
-shown = shown.dropna(subset=["category_name"]).sort_values("category_name")
+shown = shown.sort_values("category_name")
 fig = px.bar(shown, x="pct_of_all", y=["All species"] * len(shown), color="category_name",
              orientation="h", color_discrete_map=CATEGORY_COLOURS, custom_data=["n_species"],
              text=[f"<b>{code}</b> {n:,}<br>{p:.0f}%" for code, n, p in
                    zip(shown["category"], shown["n_species"], shown["pct_of_all"])])
 fig.update_traces(marker_line=dict(color="#0d1321", width=2), textposition="inside",
-                  insidetextanchor="middle", textfont=dict(color=INK, size=13),
+                  insidetextanchor="middle", textangle=0, textfont=dict(color="#0d1321", size=13),
                   hovertemplate="%{fullData.name}: %{customdata[0]:,} species (%{x:.1f}%)<extra></extra>")
 style(fig, 150, legend=True)
 fig.update_layout(barmode="stack", uniformtext=dict(minsize=11, mode="hide"),
@@ -109,28 +109,32 @@ with right:
     by_group = (species[species["category_name"].isin(AT_RISK)]
                 .groupby(["group_name", "category_name"], as_index=False).size())
     order = (by_group[by_group["category_name"] != "Near Threatened"]
-             .groupby("group_name")["size"].sum().sort_values().index.tolist())
+             .groupby("group_name")["size"].sum().sort_values().index.tolist()[-10:])  # top 10 groups
+    by_group = by_group[by_group["group_name"].isin(order)]
     fig = px.bar(by_group, x="size", y="group_name", color="category_name", orientation="h",
                  color_discrete_map=CATEGORY_COLOURS,
                  category_orders={"category_name": AT_RISK, "group_name": order[::-1]})
     fig.update_traces(marker_line=dict(color="#0d1321", width=1.5),
                       hovertemplate="%{y} · %{fullData.name}: %{x} species<extra></extra>")
     style(fig, 34 * len(order) + 110, legend=True)
-    fig.update_layout(barmode="stack", legend=dict(y=1.0, yanchor="bottom"), margin=dict(t=70))
-    fig.update_xaxes(title="Species (most threatened group at the top)")
+    fig.update_layout(barmode="stack", margin=dict(t=44),
+                      legend=dict(yref="container", y=1, yanchor="top", x=0, xanchor="left"))
+    fig.update_xaxes(title="Species at risk (10 groups with the most threatened species)")
     st.plotly_chart(fig, width="stretch", config=PLOT_CONFIG)
     
 # ==== Part 6 · Chart 4 (threats by group heatmap) ====
 st.subheader("Threats by species group")
-st.caption("Each cell: % of the group's threatened species facing that threat now. Brighter = more.")
+st.caption("Each cell: % of the group's threatened species facing that threat now. Brighter = more. Numbers show from 20% up; hover a cell for its exact value.")
 grid = summary[summary["group_name"] != "All groups"].pivot_table(
     index="group_name", columns="threat", values="pct_of_group", fill_value=0)
 if not grid.empty:
     grid = grid[overall.sort_values("n_species", ascending=False)["threat"].tolist()]  # same order as the bars
-    fig = px.imshow(grid, text_auto=".0f", aspect="auto",
+    fig = px.imshow(grid, aspect="auto",
                     color_continuous_scale=["#151d2e", "#3a2a33", "#6e3a35", "#a24e3d", THREAT])
-    fig.update_traces(xgap=2, ygap=2, hovertemplate="%{y} · %{x}: %{z:.0f}%<extra></extra>")
-    style(fig, 46 * len(grid) + 120)
+    labels = grid.map(lambda v: f"{v:.0f}" if v >= 20 else "").values  # numbers only from 20% up
+    fig.update_traces(xgap=2, ygap=2, text=labels, texttemplate="%{text}",
+                      hovertemplate="%{y} · %{x}: %{z:.0f}%<extra></extra>")
+    style(fig, 40 * len(grid) + 120)
     fig.update_layout(coloraxis_showscale=False)
     fig.update_xaxes(side="top", tickangle=0, showgrid=False,  # break long names over two lines
                      ticktext=[t.replace(" and ", "<br>and ", 1) if " and " in t else t.replace(" ", "<br>", 1)
