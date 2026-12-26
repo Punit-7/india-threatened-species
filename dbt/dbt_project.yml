@@ -12,11 +12,6 @@ models:
       +schema: marts
       +grants:
         select: ["app_reader"]
-    ai:
-      +materialized: table
-      +schema: marts
-      +grants:
-        select: ["app_reader"]
 
 seeds:
   species:

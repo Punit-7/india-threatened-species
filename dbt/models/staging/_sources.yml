@@ -7,7 +7,3 @@ sources:
       - name: assessments
       - name: load_log
       - name: rejects
-  - name: ai
-    schema: ai
-    tables:
-      - name: llm_outputs
