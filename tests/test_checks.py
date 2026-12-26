@@ -22,6 +22,12 @@ def test_unknown_category_is_rejected():
     assert rejects["reason"].tolist() == ["unknown category"]
 
 
+def test_missing_name_is_rejected():
+    good, rejects = checks.check_list(checks.tidy_list([make(taxon_scientific_name=None)]))
+    assert len(good) == 0
+    assert rejects["reason"].tolist() == ["missing id or name"]
+
+
 def test_duplicate_keeps_first_only():
     good, rejects = checks.check_list(checks.tidy_list([GOOD, GOOD]))
     assert len(good) == 1
