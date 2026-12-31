@@ -4,6 +4,7 @@ At risk here means CR, EN, VU (the three "threatened" categories) or NT.
 Each assessment is saved as its own JSON file. Files that already exist
 are skipped, so you can stop the script and run it again later.
 """
+
 import json
 from pathlib import Path
 
@@ -15,8 +16,11 @@ WANTED = {"CR", "EN", "VU", "NT"}
 
 def main():
     listing = json.loads((RAW / "india_list.json").read_text())
-    wanted = {row["assessment_id"] for row in listing
-              if row["red_list_category_code"] in WANTED}
+    wanted = {
+        row["assessment_id"]
+        for row in listing
+        if row["red_list_category_code"] in WANTED
+    }
     folder = RAW / "assessments"
     folder.mkdir(exist_ok=True)
     have = {int(p.stem) for p in folder.glob("*.json")}

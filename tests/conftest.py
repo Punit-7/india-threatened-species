@@ -1,4 +1,5 @@
 """Let the tests import code from the ingest/ folder."""
+
 import sys
 from pathlib import Path
 

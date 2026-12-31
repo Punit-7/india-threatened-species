@@ -1,10 +1,16 @@
+import checks
 import pandas as pd
 
-import checks
-
-GOOD = {"assessment_id": 10, "sis_taxon_id": 1, "taxon_scientific_name": "Panthera tigris",
-        "red_list_category_code": "EN", "year_published": "2022", "latest": True,
-        "possibly_extinct": False, "url": "u"}
+GOOD = {
+    "assessment_id": 10,
+    "sis_taxon_id": 1,
+    "taxon_scientific_name": "Panthera tigris",
+    "red_list_category_code": "EN",
+    "year_published": "2022",
+    "latest": True,
+    "possibly_extinct": False,
+    "url": "u",
+}
 
 
 def make(**changes):
@@ -17,13 +23,17 @@ def test_good_row_is_kept():
 
 
 def test_unknown_category_is_rejected():
-    good, rejects = checks.check_list(checks.tidy_list([make(red_list_category_code="XX")]))
+    good, rejects = checks.check_list(
+        checks.tidy_list([make(red_list_category_code="XX")])
+    )
     assert len(good) == 0
     assert rejects["reason"].tolist() == ["unknown category"]
 
 
 def test_missing_name_is_rejected():
-    good, rejects = checks.check_list(checks.tidy_list([make(taxon_scientific_name=None)]))
+    good, rejects = checks.check_list(
+        checks.tidy_list([make(taxon_scientific_name=None)])
+    )
     assert len(good) == 0
     assert rejects["reason"].tolist() == ["missing id or name"]
 
@@ -35,12 +45,13 @@ def test_duplicate_keeps_first_only():
 
 
 def test_old_assessment_is_rejected():
-    good, rejects = checks.check_list(checks.tidy_list([make(latest=False)]))
+    _good, rejects = checks.check_list(checks.tidy_list([make(latest=False)]))
     assert rejects["reason"].tolist() == ["not the latest assessment"]
 
 
 def test_every_reject_says_where_it_came_from():
-    _, rejects = checks.check_list(checks.tidy_list([GOOD, GOOD, make(assessment_id=11,
-                                                                      year_published="1850")]))
+    _, rejects = checks.check_list(
+        checks.tidy_list([GOOD, GOOD, make(assessment_id=11, year_published="1850")])
+    )
     assert set(rejects["source"]) == {"india_list"}
     assert pd.notna(rejects["raw_row"]).all()

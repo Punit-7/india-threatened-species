@@ -1,4 +1,5 @@
 """Download the list of every species the Red List assesses in India."""
+
 import json
 from pathlib import Path
 
@@ -15,7 +16,11 @@ def main():
 
     rows, page = [], 1
     while True:
-        params = {"page": page, "latest": "true", "scope_code": 1}  # 1 = global assessments
+        params = {
+            "page": page,
+            "latest": "true",
+            "scope_code": 1,
+        }  # 1 = global assessments
         batch = get("countries/IN", params).json()["assessments"]
         if not batch:  # an empty page means we have everything
             break
