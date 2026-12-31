@@ -28,3 +28,8 @@ skills-lock.json
 # Editors and OS
 .vscode/
 .DS_Store
+# Power BI: imported data and local settings stay on this PC
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+# Power BI report file: embeds the imported data, so keep it local (IUCN terms, section 4)
+powerbi/*.pbix

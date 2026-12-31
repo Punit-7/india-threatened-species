@@ -1,0 +1,26 @@
+{
+  "name": "India species dark (Midnight)",
+  "dataColors": ["#d0644a", "#7f8aa0", "#4f8fd6", "#c4961a"],
+  "background": "#0d1321",
+  "foreground": "#e6eaf2",
+  "tableAccent": "#d0644a",
+  "textClasses": {
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#e6eaf2" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#e6eaf2" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#9aa4b8" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 18, "color": "#e6eaf2" }
+  },
+  "visualStyles": {
+    "*": { "*": {
+      "background": [{ "show": true, "color": { "solid": { "color": "#151d2e" } }, "transparency": 0 }],
+      "border": [{ "show": false }],
+      "dropShadow": [{ "show": false }],
+      "valueAxis": [{ "gridlineColor": { "solid": { "color": "#1f2839" } } }],
+      "categoryAxis": [{ "gridlineColor": { "solid": { "color": "#1f2839" } } }]
+    } },
+    "page": { "*": {
+      "background": [{ "color": { "solid": { "color": "#0d1321" } }, "transparency": 0 }],
+      "outspace": [{ "color": { "solid": { "color": "#0d1321" } }, "transparency": 0 }]
+    } }
+  }
+}
