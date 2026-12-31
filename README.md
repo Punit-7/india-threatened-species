@@ -2,6 +2,10 @@
 
 **Dashboard:** https://india-threatened-species.streamlit.app/
 **Notebook:** https://punit-7.github.io/india-threatened-species/india_species_eda.html
+**Power BI report:** https://punit-7.github.io/india-threatened-species/powerbi-report.pdf
+(PDF of the page; the `.pbix` file stays local, see below)
+
+![Power BI report](docs/powerbi.png)
 
 The IUCN Red List is the global list of species at risk of extinction. Each
 species has an assessment written by experts: a risk category, the threats it
@@ -9,7 +13,7 @@ faces, and some free text. I wanted to know which threats put the most
 Indian species at risk, and whether different kinds of animals and plants face
 different ones. So I pulled the assessments from the Red List API, cleaned
 them, loaded them into PostgreSQL, modelled them with dbt, and built a
-notebook and a dashboard on top.
+notebook, a dashboard and a Power BI report on top.
 
 ## What I found
 
@@ -51,7 +55,11 @@ Numbers are from Red List version 2026-2.
    written observation with a number, and the findings come with 95% ranges.
 6. **Show.** A Streamlit dashboard reads the mart tables through a read-only
    database login. It cannot see the raw data. It runs on Streamlit Community
-   Cloud, with the data on a free Neon PostgreSQL database.
+   Cloud, with the data on a free Neon PostgreSQL database. The same tables
+   feed a Power BI report, built in Power BI Desktop with the same numbers.
+   The colour and font theme is in `powerbi/theme.json`. The report file
+   embeds the imported data, so it stays on my PC and is kept out of Git.
+   The PDF and picture in `docs/` are what gets shared.
 7. **Automate.** GitHub Actions runs the tests on every push, and builds the
    whole pipeline on a throwaway PostgreSQL with made-up data. A second
    workflow runs on the 1st of each month and only re-downloads when IUCN has
